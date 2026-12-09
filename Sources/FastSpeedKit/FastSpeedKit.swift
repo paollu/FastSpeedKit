@@ -18,6 +18,21 @@ public struct FastSpeedResult: Equatable, Sendable {
         guard bytes > 0, elapsedSeconds > 0.05 else { return 0 }
         return (Double(bytes) * 8.0) / elapsedSeconds / 1_000_000.0
     }
+
+    public func formatted(locale: Locale = .current) -> String {
+        if mbps < 1.0 {
+            let kbit = max(1, Int((mbps * 1000.0).rounded()))
+            return "\(kbit.formatted(.number.locale(locale))) Kbit"
+        }
+        if mbps >= 1000.0 {
+            let gbit = mbps / 1000.0
+            return "\(gbit.formatted(.number.locale(locale).precision(.fractionLength(0...1)))) Gbit"
+        }
+        if mbps < 10.0 {
+            return "\(mbps.formatted(.number.locale(locale).precision(.fractionLength(0...1)))) Mbit"
+        }
+        return "\(Int(mbps.rounded()).formatted(.number.locale(locale))) Mbit"
+    }
 }
 
 public enum FastSpeedError: Error, Equatable, Sendable {
