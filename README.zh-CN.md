@@ -6,6 +6,8 @@
 - **Android / JVM（Kotlin）：** [`kotlin/`](kotlin/README.md)
 - **LG webOS TV 与 Samsung Tizen Web（JavaScript / TypeScript）：** [`web/`](web/README.md)
 - **Samsung Tizen .NET / .NET（C#）：** [`dotnet/`](dotnet/README.md)
+- **Rust：** [`rust/`](rust/README.md)
+- **Python：** [`python/`](python/README.md)
 
 适用于 **iOS**、**macOS** 和 **tvOS** 的轻量级、兼容 Swift 6 并发的网络下载测速库，基于 Fast.com 接口实现。
 

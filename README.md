@@ -6,6 +6,8 @@ Other platform implementations:
 - **Android / JVM (Kotlin):** [`kotlin/`](kotlin/README.md)
 - **LG webOS TV & Samsung Tizen Web (JavaScript / TypeScript):** [`web/`](web/README.md)
 - **Samsung Tizen .NET / .NET (C#):** [`dotnet/`](dotnet/README.md)
+- **Rust:** [`rust/`](rust/README.md)
+- **Python:** [`python/`](python/README.md)
 
 Lightweight, Swift 6 concurrency-safe internet download speed measurement library for **iOS**, **macOS**, and **tvOS**, powered by the Fast.com endpoint.
 
