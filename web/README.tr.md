@@ -1,13 +1,13 @@
 [English](README.md) | Türkçe
 
-# Web için FastSpeedKit (LG webOS & Samsung Tizen)
+# JavaScript / TypeScript için FastSpeedKit
 
-**LG webOS TV**, **Samsung Tizen TV (Web)**, modern tarayıcılar ve Node.js ortamlarında Fast.com CDN hedefleri üzerinden indirme hızını ölçen, çalışma zamanı bağımlılığı olmayan TypeScript/JavaScript kütüphanesi.
+Tarayıcılar, WebView ortamları ve Node.js üzerinde Fast.com CDN hedefleri üzerinden internet indirme hızını ölçen, çalışma zamanı bağımlılığı olmayan TypeScript/JavaScript kütüphanesi.
 
 ## Özellikler
 
-- **Akıllı TV uyumlu:** ES2015 hedefli ESM, CommonJS, TypeScript tip tanımları ve `<script>` ile doğrudan kullanılabilen UMD paketi üretir
-- **Akış ve eski WebView desteği:** Destekleyen ortamlarda `fetch` akış (`ReadableStream`) ile veriyi RAM'de biriktirmeden anında sayıp atar; eski webOS/Tizen WebView sürümlerinde otomatik olarak `XMLHttpRequest` yedek aktarımına geçer
+- **Geniş uyumluluk:** ES2015 hedefli ESM, CommonJS, TypeScript tip tanımları ve `<script>` ile doğrudan kullanılabilen UMD paketi üretir
+- **Akış ve eski WebView desteği:** Destekleyen ortamlarda `fetch` akış (`ReadableStream`) ile veriyi bellekte biriktirmeden anında sayıp atar; eski WebView sürümlerinde otomatik olarak `XMLHttpRequest` yedek aktarımına geçer
 - **Sıfır çalışma zamanı bağımlılığı:** Ek paket veya polyfill gerektirmez
 - **`FastSpeedMonitor`:** Eşzamanlı çağrıları birleştirir; `measureIfStale()`, `isLowSpeed()` ve `subscribe()` desteği sunar
 
@@ -52,7 +52,7 @@ await monitor.measureIfStale();
 unsubscribe();
 ```
 
-### Doğrudan `<script>` etiketi (webOS / Tizen Web)
+### Doğrudan `<script>` etiketi
 
 `dist/fastspeedkit.umd.js` dosyasını uygulamanıza ekleyip yükleyin:
 
@@ -65,24 +65,6 @@ unsubscribe();
   });
 </script>
 ```
-
-## Platform Notları
-
-### LG webOS TV
-
-- Hem **Enact/React** hem de düz HTML/JS webOS uygulamalarında (webOS 4.0+ / Chromium 53+) çalışır.
-- Standart HTTPS istekleri için ek bir Luna servis izni gerekmez.
-
-### Samsung Tizen TV (Web)
-
-`config.xml` dosyanızda internet izninin ve dış alan adı erişiminin tanımlı olduğundan emin olun:
-
-```xml
-<tizen:privilege name="http://tizen.org/privilege/internet"/>
-<access origin="*" subdomains="true"/>
-```
-
-(Daha sıkı kapsam isterseniz `https://api.fast.com` ve `nflxvideo.net` CDN alan adlarını tanımlayabilirsiniz.)
 
 ## Lisans
 

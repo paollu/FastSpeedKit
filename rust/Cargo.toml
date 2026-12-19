@@ -4,8 +4,10 @@ version = "1.0.0"
 edition = "2021"
 rust-version = "1.70"
 license = "MIT"
-description = "Lightweight, async download speed measurement library powered by Fast.com"
+description = "Lightweight, async Fast.com internet download speed test library for Rust"
 repository = "https://github.com/paollu/FastSpeedKit"
+keywords = ["speedtest", "fast-com", "bandwidth", "network", "mbps"]
+categories = ["network-programming", "asynchronous"]
 
 [dependencies]
 reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }

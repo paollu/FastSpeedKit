@@ -6,7 +6,8 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <PackageId>FastSpeedKit</PackageId>
     <Version>1.0.0</Version>
-    <Description>Lightweight Fast.com download speed measurement library for Samsung Tizen .NET and .NET applications.</Description>
+    <Description>Lightweight, zero-dependency Fast.com internet download speed test library for C# and .NET (netstandard2.0 &amp; net8.0).</Description>
+    <PackageTags>speedtest;fast-com;internet-speed;download-speed;bandwidth;throughput;mbps;network;dotnet;csharp</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/paollu/FastSpeedKit</RepositoryUrl>
   </PropertyGroup>

@@ -1,13 +1,13 @@
 [English](README.md) | Türkçe
 
-# .NET için FastSpeedKit (Samsung Tizen .NET)
+# C# / .NET için FastSpeedKit
 
-**Samsung Tizen .NET** (Tizen 4.0–9.0+) ve genel .NET uygulamalarında Fast.com CDN hedefleri üzerinden indirme hızını ölçen, harici bağımlılığı olmayan C# / .NET kütüphanesi.
+Fast.com CDN hedefleri üzerinden internet indirme hızını ölçen, harici bağımlılığı olmayan C# / .NET kütüphanesi.
 
 ## Hedefler
 
-- `netstandard2.0` — **Tizen .NET 4.0–7.0+** (NUI / Xamarin.Forms) ve .NET Framework / .NET Core uyumlu
-- `net8.0` — **Tizen .NET 8.0/9.0+** ve modern .NET uygulamaları için optimize edilmiş
+- `netstandard2.0` — .NET Framework, .NET Core ve çapraz platform .NET ortamlarıyla uyumlu
+- `net8.0` — modern .NET uygulamaları için optimize edilmiş
 
 Hiçbir üçüncü parti NuGet paketi gerektirmez (`netstandard2.0` üzerinde `DataContractJsonSerializer`, `net8.0+` üzerinde `System.Text.Json` kullanır).
 
@@ -43,16 +43,6 @@ monitor.StateChanged += (sender, state) =>
 };
 
 await monitor.MeasureIfStaleAsync();
-```
-
-## Samsung Tizen .NET Notları
-
-`tizen-manifest.xml` dosyanızda internet iznini tanımlayın:
-
-```xml
-<privileges>
-    <privilege>http://tizen.org/privilege/internet</privilege>
-</privileges>
 ```
 
 ## Lisans

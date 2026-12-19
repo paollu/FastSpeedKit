@@ -9,7 +9,32 @@ description = "Zero-dependency Fast.com download speed measurement library for P
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
+keywords = [
+    "speedtest",
+    "fast-com",
+    "internet-speed",
+    "download-speed",
+    "bandwidth",
+    "throughput",
+    "mbps",
+    "network",
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet",
+    "Topic :: System :: Networking",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/paollu/FastSpeedKit"
+Repository = "https://github.com/paollu/FastSpeedKit"
+Issues = "https://github.com/paollu/FastSpeedKit/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

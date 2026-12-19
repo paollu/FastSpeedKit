@@ -2,16 +2,23 @@
 
 # FastSpeedKit
 
-Diğer platform sürümleri:
-- **Android / JVM (Kotlin):** [`kotlin/`](kotlin/README.tr.md)
-- **LG webOS TV & Samsung Tizen Web (JavaScript / TypeScript):** [`web/`](web/README.tr.md)
-- **Samsung Tizen .NET / .NET (C#):** [`dotnet/`](dotnet/README.tr.md)
-- **Rust:** [`rust/`](rust/README.tr.md)
-- **Python:** [`python/`](python/README.tr.md)
+[![CI](https://github.com/paollu/FastSpeedKit/actions/workflows/ci.yml/badge.svg)](https://github.com/paollu/FastSpeedKit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**iOS**, **macOS** ve **tvOS** için Fast.com altyapısını kullanan, hafif ve Swift 6 eşzamanlılık uyumlu internet indirme hızı ölçüm kütüphanesi.
+**Fast.com API** altyapısını kullanarak gerçek bant genişliğini ve indirme hızını (**Mbps**) ölçen, sıfır veya minimum bağımlılıklı internet hız testi kütüphanesi. **Swift**, **Kotlin**, **JavaScript / TypeScript**, **C# / .NET**, **Rust** ve **Python** desteği içerir.
 
-## Özellikler
+## Diller ve Sürümler
+
+| Dil | Platform / Çalışma Ortamı | Dizin |
+| :--- | :--- | :--- |
+| **Swift** | iOS 17+, macOS 14+, tvOS 17+ | Kök (`Package.swift`) |
+| **Kotlin** | Android API 24+, JVM | [`kotlin/`](kotlin/README.tr.md) |
+| **JavaScript / TypeScript** | Tarayıcılar, WebView, Node.js | [`web/`](web/README.tr.md) |
+| **C# / .NET** | .NET Standard 2.0, .NET 8+ | [`dotnet/`](dotnet/README.tr.md) |
+| **Rust** | Rust 1.70+ (`tokio`) | [`rust/`](rust/README.tr.md) |
+| **Python** | Python 3.9+ (yalnızca stdlib) | [`python/`](python/README.tr.md) |
+
+## Özellikler (Swift)
 
 - **Çoklu Platform:** **iOS 17+**, **macOS 14+** ve **tvOS 17+** desteği
 - **Gerçek Mbps Ölçümü:** Fast.com CDN hedeflerinden sınırlı bir süre boyunca eşzamanlı veri indirerek gerçek indirme hızını (Mbps) ölçer

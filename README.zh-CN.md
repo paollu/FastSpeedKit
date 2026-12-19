@@ -2,16 +2,23 @@
 
 # FastSpeedKit
 
-其他平台版本：
-- **Android / JVM（Kotlin）：** [`kotlin/`](kotlin/README.md)
-- **LG webOS TV 与 Samsung Tizen Web（JavaScript / TypeScript）：** [`web/`](web/README.md)
-- **Samsung Tizen .NET / .NET（C#）：** [`dotnet/`](dotnet/README.md)
-- **Rust：** [`rust/`](rust/README.md)
-- **Python：** [`python/`](python/README.md)
+[![CI](https://github.com/paollu/FastSpeedKit/actions/workflows/ci.yml/badge.svg)](https://github.com/paollu/FastSpeedKit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-适用于 **iOS**、**macOS** 和 **tvOS** 的轻量级、兼容 Swift 6 并发的网络下载测速库，基于 Fast.com 接口实现。
+基于 **Fast.com API** 的轻量级网络下载测速库，可真实测量带宽与吞吐量（**Mbps**），提供零依赖或极简依赖的 **Swift**、**Kotlin**、**JavaScript / TypeScript**、**C# / .NET**、**Rust** 与 **Python** 实现。
 
-## 特性
+## 支持语言与实现
+
+| 语言 | 平台 / 运行环境 | 目录 |
+| :--- | :--- | :--- |
+| **Swift** | iOS 17+, macOS 14+, tvOS 17+ | 根目录（`Package.swift`） |
+| **Kotlin** | Android API 24+, JVM | [`kotlin/`](kotlin/README.md) |
+| **JavaScript / TypeScript** | 浏览器, WebView, Node.js | [`web/`](web/README.md) |
+| **C# / .NET** | .NET Standard 2.0, .NET 8+ | [`dotnet/`](dotnet/README.md) |
+| **Rust** | Rust 1.70+（`tokio`） | [`rust/`](rust/README.md) |
+| **Python** | Python 3.9+（仅标准库） | [`python/`](python/README.md) |
+
+## 特性（Swift）
 
 - **多平台支持：** 支持 **iOS 17+**、**macOS 14+** 和 **tvOS 17+**
 - **真实 Mbps 测速：** 在限定时间窗口内从 Fast.com CDN 节点并发下载，计算真实下载吞吐量（Mbps）

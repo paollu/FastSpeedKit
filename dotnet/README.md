@@ -1,13 +1,13 @@
 English | [Türkçe](README.tr.md)
 
-# FastSpeedKit for .NET (Samsung Tizen .NET)
+# FastSpeedKit for C# / .NET
 
-Zero-dependency C# / .NET library for measuring download throughput against Fast.com CDN targets on **Samsung Tizen .NET** (Tizen 4.0–9.0+) and general .NET applications.
+Zero-dependency C# / .NET library for measuring internet download speed and throughput against Fast.com CDN targets.
 
 ## Targets
 
-- `netstandard2.0` — compatible with **Tizen .NET 4.0–7.0+** (NUI / Xamarin.Forms) and .NET Framework / .NET Core
-- `net8.0` — optimized for **Tizen .NET 8.0/9.0+** and modern .NET apps
+- `netstandard2.0` — compatible with .NET Framework, .NET Core, and cross-platform .NET runtimes
+- `net8.0` — optimized for modern .NET applications
 
 Uses zero external NuGet packages (`DataContractJsonSerializer` on `netstandard2.0`, `System.Text.Json` on `net8.0+`).
 
@@ -41,7 +41,7 @@ Console.WriteLine(result.Formatted());
 
 ### Observable monitor (`FastSpeedMonitor`)
 
-`FastSpeedMonitor` implements `INotifyPropertyChanged` and exposes `StateChanged` for NUI / MVVM bindings. Concurrent calls share the active measurement.
+`FastSpeedMonitor` implements `INotifyPropertyChanged` and exposes `StateChanged` for UI / MVVM bindings. Concurrent calls share the active measurement.
 
 ```csharp
 using System;
@@ -58,16 +58,6 @@ Console.WriteLine($"Low speed: {monitor.IsLowSpeed(8.0)}");
 ```
 
 Dispose monitors that you create directly when they are no longer needed.
-
-## Samsung Tizen .NET Notes
-
-Ensure `tizen-manifest.xml` declares the internet privilege:
-
-```xml
-<privileges>
-    <privilege>http://tizen.org/privilege/internet</privilege>
-</privileges>
-```
 
 ## License
 

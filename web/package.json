@@ -1,7 +1,29 @@
 {
   "name": "fastspeedkit",
   "version": "1.0.0",
-  "description": "Fast.com download speed measurement library for LG webOS TV, Samsung Tizen Web, browsers, and Node.js",
+  "description": "Lightweight, zero-dependency Fast.com internet download speed test library for JavaScript, TypeScript, browsers, and Node.js",
+  "keywords": [
+    "speedtest",
+    "fast-com",
+    "internet-speed",
+    "download-speed",
+    "bandwidth",
+    "throughput",
+    "mbps",
+    "network",
+    "typescript",
+    "javascript",
+    "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paollu/FastSpeedKit.git",
+    "directory": "web"
+  },
+  "homepage": "https://github.com/paollu/FastSpeedKit#readme",
+  "bugs": {
+    "url": "https://github.com/paollu/FastSpeedKit/issues"
+  },
   "license": "MIT",
   "type": "module",
   "main": "./dist/cjs/index.js",

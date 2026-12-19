@@ -2,16 +2,23 @@ English | [Türkçe](README.tr.md) | [简体中文](README.zh-CN.md)
 
 # FastSpeedKit
 
-Other platform implementations:
-- **Android / JVM (Kotlin):** [`kotlin/`](kotlin/README.md)
-- **LG webOS TV & Samsung Tizen Web (JavaScript / TypeScript):** [`web/`](web/README.md)
-- **Samsung Tizen .NET / .NET (C#):** [`dotnet/`](dotnet/README.md)
-- **Rust:** [`rust/`](rust/README.md)
-- **Python:** [`python/`](python/README.md)
+[![CI](https://github.com/paollu/FastSpeedKit/actions/workflows/ci.yml/badge.svg)](https://github.com/paollu/FastSpeedKit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Lightweight, Swift 6 concurrency-safe internet download speed measurement library for **iOS**, **macOS**, and **tvOS**, powered by the Fast.com endpoint.
+Lightweight internet download speed test library powered by the **Fast.com API**, measuring real bandwidth and throughput in **Mbps** with zero or minimal dependencies across **Swift**, **Kotlin**, **JavaScript / TypeScript**, **C# / .NET**, **Rust**, and **Python**.
 
-## Features
+## Languages & Implementations
+
+| Language | Platforms / Runtime | Directory |
+| :--- | :--- | :--- |
+| **Swift** | iOS 17+, macOS 14+, tvOS 17+ | Root (`Package.swift`) |
+| **Kotlin** | Android API 24+, JVM | [`kotlin/`](kotlin/README.md) |
+| **JavaScript / TypeScript** | Browsers, WebViews, Node.js | [`web/`](web/README.md) |
+| **C# / .NET** | .NET Standard 2.0, .NET 8+ | [`dotnet/`](dotnet/README.md) |
+| **Rust** | Rust 1.70+ (`tokio`) | [`rust/`](rust/README.md) |
+| **Python** | Python 3.9+ (stdlib only) | [`python/`](python/README.md) |
+
+## Features (Swift)
 
 - **Multi-platform:** Supports **iOS 17+**, **macOS 14+**, and **tvOS 17+**
 - **Real Mbps measurement:** Downloads concurrently from Fast.com CDN targets over a bounded time window to measure actual throughput in Mbps
