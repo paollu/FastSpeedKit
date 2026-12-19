@@ -2,6 +2,11 @@
 
 # FastSpeedKit
 
+Diğer platform sürümleri:
+- **Android / JVM (Kotlin):** [`kotlin/`](kotlin/README.tr.md)
+- **LG webOS TV & Samsung Tizen Web (JavaScript / TypeScript):** [`web/`](web/README.tr.md)
+- **Samsung Tizen .NET / .NET (C#):** [`dotnet/`](dotnet/README.tr.md)
+
 **iOS**, **macOS** ve **tvOS** için Fast.com altyapısını kullanan, hafif ve Swift 6 eşzamanlılık uyumlu internet indirme hızı ölçüm kütüphanesi.
 
 ## Özellikler
